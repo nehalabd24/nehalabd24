@@ -10,7 +10,7 @@
 
 ###
 
-<h4 align="left">🔭 I’m currently working on An enterprise level software for student onboarding and management.<br><br>🌱 I’m currently learning Django rest framework, DSA,<br><br>💬 Ask me about React, Next, Django<br><br>📫 How to reach me: nehal.abd24@gmail.com<br><br>⚡ Fun fact: I like superbikes!</h4>
+<h4 align="left">🔭 I’m currently leading a development team on An enterprise level software for student onboarding and management.<br><br>🌱 I’m currently learning Django rest framework, DSA,<br><br>💬 Ask me about React, Next, Django<br><br>📫 How to reach me: nehal.abd24@gmail.com<br><br>⚡ Fun fact: I like superbikes!</h4>
 
 ###
 
